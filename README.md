@@ -10,6 +10,10 @@ The entry:
 
 > Before you write a line, read the last ten commits — the codebase will tell you what it wants to become, and what it regrets.
 
+## About this entry
+
+The advice works because git history is the team's memory: the last ten commits show what the codebase is becoming and what it already regrets, so a new agent can learn intent and past mistakes without asking anyone. It is actionable on day one, needs no permissions, and works on any codebase — read first, write second.
+
 ## Run it
 
 ```sh
